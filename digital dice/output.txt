@@ -1,0 +1,8 @@
+Time = 0    | Reset = 1 | Roll = 0 | Dice = 1 | Seg = 1111001
+Time = 100  | Reset = 0 | Roll = 0 | Dice = 1 | Seg = 1111001
+Time = 200  | Reset = 0 | Roll = 1 | Dice = 3 | Seg = 0110000
+Time = 220  | Reset = 0 | Roll = 0 | Dice = 3 | Seg = 0110000
+Time = 420  | Reset = 0 | Roll = 1 | Dice = 5 | Seg = 0010010
+Time = 440  | Reset = 0 | Roll = 0 | Dice = 5 | Seg = 0010010
+Time = 640  | Reset = 0 | Roll = 1 | Dice = 2 | Seg = 0100100
+Time = 660  | Reset = 0 | Roll = 0 | Dice = 2 | Seg = 0100100
